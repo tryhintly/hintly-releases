@@ -8,7 +8,7 @@ Hintly is an AI interview, meeting and presentation assistant for Mac and Window
 
 **[Download for Mac](https://github.com/tryhintly/hintly-releases/releases/latest/download/Hintly-Mac-arm64.dmg)** (Apple Silicon, macOS 13 or newer) · **[Download for Windows](https://apps.microsoft.com/detail/9NWTGVS1RVL9)** (Windows 10 version 2004 or later) · **[tryhintly.com](https://www.tryhintly.com/)**
 
-**[Watch the 36-second video](assets/hintly-36s.mp4)**
+https://github.com/user-attachments/assets/55c0af93-a754-49df-808d-d09c735e6a88
 
 ## What it does
 
